@@ -1,7 +1,7 @@
 terraform {
 backend "s3" {
     bucket = "divya-terraform"
-    key    = "terraform.tfstate"
+    key    = "divya-key.pem"
     region = "ap-south-1"
   }
 }
