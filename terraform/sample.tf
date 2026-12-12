@@ -18,11 +18,12 @@ resource "aws_instance" "myec2"{
 }
 
 output  "instance_id" {
-     values = aws_instance.myec2.id
+     value = aws_instance.myec2.id
      description = "the id of instance"
 }
 output "instance_public_ip" {
-    values = aws_instance.myec2.public_ip
+    value = aws_instance.myec2.public_ip
+    description = "the public ip of instance"
 }
 
 variable "instance_type" {
