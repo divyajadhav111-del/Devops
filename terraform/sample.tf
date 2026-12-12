@@ -51,10 +51,12 @@ variable "ami" {
     default     = "ami-088eb9d59b000755d"
 }
 variable "tags" {
+    description = "Tags to apply to the instance"
     type = map(string)
     default = {
     Name = "myec2"
     name = "divya"
     department = "Devops"
-    projecte = "terraform"
+    project = "terraform"
+    }
 }
