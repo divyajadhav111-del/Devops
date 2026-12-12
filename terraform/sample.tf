@@ -50,8 +50,7 @@ variable "ami" {
     description = "AMI ID to use for the instance"
     default     = "ami-088eb9d59b000755d"
 }
-variable "tags"{
-    description = "Tags to apply to the instance"
+variable "tags" {
     type = map(string)
     default = {
     Name = "myec2"
