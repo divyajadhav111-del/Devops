@@ -50,7 +50,7 @@ variable "ami" {
     description = "AMI ID to use for the instance"
     default     = "ami-088eb9d59b000755d"
 }
-variable "tags" {
+variable "tags"{
     description = "Tags to apply to the instance"
     type = map(string)
     default = {
